@@ -7,25 +7,25 @@
 
 ---
 
-## Day 1
+## Day 1    2026.3.11
 
 | # | 题号 | 题目 | 链接 | Result |
 |---|------|------|------|--------|
-| 1 | 739 | Daily Temperatures | [Link](https://leetcode.cn/problems/daily-temperatures/?envType=study-plan-v2&envId=top-100-liked) | |
-| 2 | 21 | Merge Two Sorted Lists | [Link](https://leetcode.cn/problems/merge-two-sorted-lists/?envType=study-plan-v2&envId=top-100-liked) | |
-| 3 | 200 | Number of Islands | [Link](https://leetcode.cn/problems/number-of-islands/?envType=study-plan-v2&envId=top-100-liked) | |
-| 4 | 118 | Pascals Triangle | [Link](https://leetcode.cn/problems/pascals-triangle/?envType=study-plan-v2&envId=top-100-liked) | |
-| 5 | 33 | Search in Rotated Sorted Array | [Link](https://leetcode.cn/problems/search-in-rotated-sorted-array/?envType=study-plan-v2&envId=top-100-liked) | |
+| 1 | 739 | Daily Temperatures | [Link](https://leetcode.cn/problems/daily-temperatures/?envType=study-plan-v2&envId=top-100-liked) | ⚠️ 看了提示后AC，主要是记得判断是否为空 |
+| 2 | 21 | Merge Two Sorted Lists | [Link](https://leetcode.cn/problems/merge-two-sorted-lists/?envType=study-plan-v2&envId=top-100-liked) | ❌ 看了题解-->重做 |
+| 3 | 200 | Number of Islands | [Link](https://leetcode.cn/problems/number-of-islands/?envType=study-plan-v2&envId=top-100-liked) | ✅ 独立AC |
+| 4 | 118 | Pascals Triangle | [Link](https://leetcode.cn/problems/pascals-triangle/?envType=study-plan-v2&envId=top-100-liked) | ✅ 独立AC |
+| 5 | 33 | Search in Rotated Sorted Array | [Link](https://leetcode.cn/problems/search-in-rotated-sorted-array/?envType=study-plan-v2&envId=top-100-liked) | ✅ 独立AC |
 
-## Day 2
+## Day 2    2026.3.12
 
 | # | 题号 | 题目 | 链接 | Result |
 |---|------|------|------|--------|
-| 1 | 114 | Flatten Binary Tree to Linked List | [Link](https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/?envType=study-plan-v2&envId=top-100-liked) | |
-| 2 | 283 | Move Zeroes | [Link](https://leetcode.cn/problems/move-zeroes/?envType=study-plan-v2&envId=top-100-liked) | |
-| 3 | 32 | Longest Valid Parentheses | [Link](https://leetcode.cn/problems/longest-valid-parentheses/?envType=study-plan-v2&envId=top-100-liked) | |
+| 1 | 114 | Flatten Binary Tree to Linked List | [Link](https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/?envType=study-plan-v2&envId=top-100-liked) | ✅ 独立AC |
+| 2 | 283 | Move Zeroes | [Link](https://leetcode.cn/problems/move-zeroes/?envType=study-plan-v2&envId=top-100-liked) | ✅ 独立AC |
+| 3 | 32 | Longest Valid Parentheses | [Link](https://leetcode.cn/problems/longest-valid-parentheses/?envType=study-plan-v2&envId=top-100-liked) | ⏭️困难题 |
 | 4 | 146 | LRU Cache | [Link](https://leetcode.cn/problems/lru-cache/?envType=study-plan-v2&envId=top-100-liked) | |
-| 5 | 438 | Find All Anagrams in a String | [Link](https://leetcode.cn/problems/find-all-anagrams-in-a-string/?envType=study-plan-v2&envId=top-100-liked) | |
+| 5 | 438 | Find All Anagrams in a String | [Link](https://leetcode.cn/problems/find-all-anagrams-in-a-string/?envType=study-plan-v2&envId=top-100-liked) | ❌ 看了题解---还没有看 |
 
 ## Day 3
 
@@ -104,7 +104,7 @@
 | 1 | 41 | First Missing Positive | [Link](https://leetcode.cn/problems/first-missing-positive/?envType=study-plan-v2&envId=top-100-liked) | |
 | 2 | 20 | Valid Parentheses | [Link](https://leetcode.cn/problems/valid-parentheses/?envType=study-plan-v2&envId=top-100-liked) | |
 | 3 | 142 | Linked List Cycle II | [Link](https://leetcode.cn/problems/linked-list-cycle-ii/?envType=study-plan-v2&envId=top-100-liked) | |
-| 4 | 55 | Jump Game | [Link](https://leetcode.cn/problems/jump-game/?envType=study-plan-v2&envId=top-100-liked) | |
+| 4 | 55 | Jump Game | [Link](https://leetcode.cn/problems/jump-game/?envType=study-plan-v2&envId=top-100-liked) | ✅ 独立AC |
 | 5 | 199 | Binary Tree Right Side View | [Link](https://leetcode.cn/problems/binary-tree-right-side-view/?envType=study-plan-v2&envId=top-100-liked) | |
 
 ## Day 11
@@ -143,7 +143,7 @@
 |---|------|------|------|--------|
 | 1 | 19 | Remove Nth Node From End of List | [Link](https://leetcode.cn/problems/remove-nth-node-from-end-of-list/?envType=study-plan-v2&envId=top-100-liked) | |
 | 2 | 207 | Course Schedule | [Link](https://leetcode.cn/problems/course-schedule/?envType=study-plan-v2&envId=top-100-liked) | |
-| 3 | 54 | Spiral Matrix | [Link](https://leetcode.cn/problems/spiral-matrix/?envType=study-plan-v2&envId=top-100-liked) | |
+| 3 | 54 | Spiral Matrix | [Link](https://leetcode.cn/problems/spiral-matrix/?envType=study-plan-v2&envId=top-100-liked) | ✅ 独立AC |
 | 4 | 152 | Maximum Product Subarray | [Link](https://leetcode.cn/problems/maximum-product-subarray/?envType=study-plan-v2&envId=top-100-liked) | |
 | 5 | 104 | Maximum Depth of Binary Tree | [Link](https://leetcode.cn/problems/maximum-depth-of-binary-tree/?envType=study-plan-v2&envId=top-100-liked) | |
 
@@ -203,7 +203,7 @@
 | 1 | 121 | Best Time to Buy and Sell Stock | [Link](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/?envType=study-plan-v2&envId=top-100-liked) | |
 | 2 | 24 | Swap Nodes in Pairs | [Link](https://leetcode.cn/problems/swap-nodes-in-pairs/?envType=study-plan-v2&envId=top-100-liked) | |
 | 3 | 4 | Median of Two Sorted Arrays | [Link](https://leetcode.cn/problems/median-of-two-sorted-arrays/?envType=study-plan-v2&envId=top-100-liked) | |
-| 4 | 153 | Find Minimum in Rotated Sorted Array | [Link](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/?envType=study-plan-v2&envId=top-100-liked) | |
+| 4 | 153 | Find Minimum in Rotated Sorted Array | [Link](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/?envType=study-plan-v2&envId=top-100-liked) | ⚠️ 看了提示后AC |
 | 5 | 208 | Implement Trie | [Link](https://leetcode.cn/problems/implement-trie-prefix-tree/?envType=study-plan-v2&envId=top-100-liked) | |
 
 ## Day 21
@@ -219,11 +219,12 @@
 
 ## 复盘统计
 
-| 统计项 | 数量 |
-|--------|------|
-| ✅ 独立AC | |
-| ⚠️ 看提示后AC | |
-| ❌ 看了题解 | |
-| ⏭️ 跳过 | |
-
-> 建议：完成全部100题后，把 ❌ 和 ⏭️ 的题目整理出来，一周后二刷。
+| 统计项 | 数量 | 占比 |
+|--------|------|------|
+| 总题数 | 103 | 100% |
+| 已完成 | 12 | 11.7% |
+| ✅ 独立AC | 7 | 6.8% |
+| ⚠️ 看提示后AC | 2 | 1.9% |
+| ❌ 看了题解 | 2 | 1.9% |
+| ⏭️ 跳过 | 1 | 1.0% |
+| 🔲 未做 | 91 | 88.3% |
